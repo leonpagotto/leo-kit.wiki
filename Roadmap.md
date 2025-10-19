@@ -10,6 +10,33 @@ To create the most intelligent, automated, and developer-friendly project manage
 
 ## 📊 Release History
 
+### ✅ v3.0.1 - Enhanced Workflow & Status Management (October 19, 2025)
+**Status:** ✅ Released
+
+**Improvements:**
+- Enhanced automatic status update enforcement
+- Critical requirement for immediate status updates when starting work
+- Updated installation banner to highlight multi-AI support
+- Comprehensive wiki documentation updates
+- Better AI assistant guidance on project management
+
+### ✅ v3.0.0 - Multi-AI Assistant Support (October 19, 2025)
+**Status:** ✅ Released
+
+**Major Features:**
+- Support for 4 AI assistants (Copilot, Cursor, Cline, Codeium)
+- New `leo ai` command (list, add, remove, sync)
+- AI selection during initialization
+- AI-specific optimized instructions (~40KB each)
+- Backward compatible with v2.x Copilot setups
+- Universal template system with adapter architecture
+
+**Impact:**
+- Support 80%+ of AI coding assistant users
+- Enable enterprise adoption (AWS/Google users in roadmap)
+- Broader market reach beyond Copilot-only
+- Each AI gets tailored workflow guidance
+
 ### ✅ v2.4.0 - Intelligent Spec-First Decision Making (October 19, 2025)
 **Status:** ✅ Released
 
@@ -87,20 +114,40 @@ To create the most intelligent, automated, and developer-friendly project manage
 
 ## 🚧 In Progress
 
-### v2.4.1 - Polish & Bug Fixes (November 2025)
-**Status:** 🟡 Planning
+### v3.0.2 - AI Instruction Merging (October 2025)
+**Status:** 🟡 In Progress
+
+**Goal:** Smart merge of existing AI instructions instead of skipping
+
+**Features:**
+- Detect existing AI instruction files
+- Parse and preserve user's custom content
+- Merge LEO standards with existing instructions
+- Add clear section markers (LEO vs Project-specific)
+- Create backup before merging
+- Prompt for user confirmation
+
+**Impact:**
+- Better onboarding for projects with existing instructions
+- Preserve project-specific conventions
+- Enable LEO adoption in mature projects
+
+See issue #15 for details
+
+### v3.1.0 - Polish & Enhancements (November 2025)
+**Status:** � Planned
 
 **Goals:**
-- Bug fixes from v2.4.0 feedback
-- Spec template improvements
+- Bug fixes from v3.0.x feedback
+- Multi-AI workflow improvements
 - Documentation enhancements
 - Performance optimizations
 
 **Planned Improvements:**
-- [ ] Spec validation (check for missing sections)
-- [ ] Better decision logic explanations
-- [ ] More spec examples
-- [ ] Video tutorials for spec workflow
+- [ ] AI instruction diff command
+- [ ] Better AI detection and auto-selection
+- [ ] More AI-specific optimization examples
+- [ ] Video tutorials for multi-AI workflow
 
 ---
 
