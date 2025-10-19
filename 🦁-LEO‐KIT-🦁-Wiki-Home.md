@@ -1,4 +1,4 @@
-# Welcome to the LEO Workflow Kit Wiki!
+# Welcome to Your Beloved CLI Kit Wiki!
 
 > **Your comprehensive guide to mastering AI-powered workflow automation**
 
