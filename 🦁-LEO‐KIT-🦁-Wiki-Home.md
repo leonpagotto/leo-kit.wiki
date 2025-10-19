@@ -1,4 +1,4 @@
-# Welcome to Your Beloved CLI Kit Wiki!
+# Welcome <3
 
 > **Your comprehensive guide to mastering AI-powered workflow automation**
 
