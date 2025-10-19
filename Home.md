@@ -6,8 +6,8 @@
 
 LEO Workflow Kit is a powerful CLI tool that revolutionizes software development project management through:
 
-- **� Intelligent Spec-First AI**: Automatically decides when to create specs vs direct issues
-- **�🤖 AI-Powered Automation**: GitHub Copilot automatically creates and manages issues
+- **🚀 Intelligent Spec-First AI**: Automatically decides when to create specs vs direct issues
+- **🤖 AI-Powered Automation**: GitHub Copilot automatically creates and manages issues
 - **📊 Intelligent Project Management**: Auto-sync with GitHub Projects with smart status updates
 - **🎯 Spec-Driven Development**: Enforce best practices and documentation-first approach
 - **🔧 Zero Configuration**: Works out-of-the-box with sensible defaults
