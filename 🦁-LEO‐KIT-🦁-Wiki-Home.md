@@ -1,4 +1,4 @@
-# Welcome to the LEO Workflow Kit Wiki! 🦁
+# Welcome to the LEO Workflow Kit Wiki!
 
 > **Your comprehensive guide to mastering AI-powered workflow automation**
 
