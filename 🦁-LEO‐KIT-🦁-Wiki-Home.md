@@ -1,10 +1,9 @@
-# Welcome <3
-
-> **Your comprehensive guide to mastering AI-powered workflow automation**
+# Welcome <3 
+**Your comprehensive guide to mastering AI-powered workflow automation**
 
 ## 🌟 What is LEO Workflow Kit?
 
-LEO Workflow Kit is a powerful CLI tool that revolutionizes software development project management through:
+> **LEO Workflow Kit is a powerful CLI tool that revolutionizes software development project management through:**
 
 - **🤖 AI-Powered Automation**: GitHub Copilot automatically creates and manages issues
 - **📊 Intelligent Project Management**: Auto-sync with GitHub Projects with smart status updates
